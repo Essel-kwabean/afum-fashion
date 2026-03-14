@@ -1,0 +1,20 @@
+# PHP backend files (old version)
+*.php
+*.sql
+
+# Old folders
+admin/
+includes/
+templates/
+uploads/
+js/
+
+# Misc
+.vscode/
+*.DS_Store
+._.DS_Store
+images/.DS_Store
+images/._.DS_Store
+
+# Old docs
+PROJECT_DOCUMENTATION.md

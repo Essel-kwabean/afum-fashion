@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afum Fashion - Discover Your Style Today</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="images/Essel_logo.png" alt="Afum Fashion">
+                    <span>Afum Fashion</span>
+                </div>
+                <nav class="nav-links">
+                    <a href="#home" class="active">Home</a>
+                    <a href="#shop">Shop</a>
+                    <a href="#collections">Collections</a>
+                    <a href="#customOrder">Custom Order</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="nav-icons">
+                    <button class="icon-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn" id="userBtn"><i class="fas fa-user"></i></button>
+                    <button class="icon-btn" id="wishlistBtn"><i class="fas fa-heart"></i><span class="badge">0</span></button>
+                    <button class="icon-btn" id="cartBtn"><i class="fas fa-shopping-bag"></i><span class="badge">0</span></button>
+                    <button class="mobile-menu" id="mobileMenu"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Discover Your Style Today!</h1>
+                    <p>Experience the elegance of authentic African fashion. Custom-made designs crafted with premium fabrics like Ankara, Kente, and traditional materials that celebrate your heritage.</p>
+                    <button class="btn-gold">SHOP NOW</button>
+                </div>
+                <div class="hero-image">
+                    <img src="images/women/women4.jpg" alt="Fashion Model">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMOTIONAL CATEGORY ROW -->
+    <section class="promo-categories">
+        <div class="container">
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <h3>Exclusive</h3>
+                    <p>Limited Edition</p>
+                </div>
+                <div class="promo-card featured">
+                    <h3>Spring Collection</h3>
+                    <button class="btn-outline">Shop Now</button>
+                </div>
+                <div class="promo-card">
+                    <h3>One Class Collection</h3>
+                    <p>Premium Quality</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS SECTION -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <img src="images/Essel_logo.png" alt="Featured Brand" class="brand-logo">
+                <h2>Featured Collection</h2>
+            </div>
+            <div class="featured-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/men/men1.jpg" alt="Men Wear">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="viewProduct(1)"><i class="fas fa-eye"></i></button>
+                            <button class="add-wishlist"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Men's Classic Wear</h3>
+                        <p class="price">GH₵ 450.00</p>
+                        <button class="btn-add-cart" onclick="addToCart(1)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/women/women2.jpg" alt="Women Wear">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="viewProduct(2)"><i class="fas fa-eye"></i></button>
+                            <button class="add-wishlist"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Women's Elegant Dress</h3>
+                        <p class="price">GH₵ 520.00</p>
+                        <button class="btn-add-cart" onclick="addToCart(2)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="discount-card">
+                    <div class="discount-content">
+                        <h2>30% OFF</h2>
+                        <p>Special Offer</p>
+                        <button class="btn-gold">SHOP NOW</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/couple/couple1.png" alt="Couple Wear">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="viewProduct(3)"><i class="fas fa-eye"></i></button>
+                            <button class="add-wishlist"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Couple Matching Set</h3>
+                        <p class="price">GH₵ 890.00</p>
+                        <button class="btn-add-cart" onclick="addToCart(3)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/girls/girl2.jpg" alt="Girls Wear">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="viewProduct(4)"><i class="fas fa-eye"></i></button>
+                            <button class="add-wishlist"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Girls' Fashion Dress</h3>
+                        <p class="price">GH₵ 280.00</p>
+                        <button class="btn-add-cart" onclick="addToCart(4)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPULAR PRODUCTS SECTION -->
+    <section class="popular-section">
+        <div class="container">
+            <h2 class="section-title">Popular Products</h2>
+            <div class="products-grid" id="popularProducts">
+                <!-- Products will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FASHION & ACCESSORIES SECTION -->
+    <section class="accessories-section">
+        <div class="container">
+            <h2 class="section-title">Fashion & Accessories</h2>
+            <div class="accessories-grid" id="accessoriesProducts">
+                <!-- Products will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p style="text-align: center; color: var(--gray); margin-bottom: 50px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
+            </p>
+            <div class="contact-wrapper">
+                <div class="contact-info-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>+233 59 657 5569</p>
+                        <p>WhatsApp Available</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>afumfashion@gmail.com</p>
+                        <p>We reply within 24 hours</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Delivery</h3>
+                        <p>Nationwide Delivery</p>
+                        <p>Ghana & Beyond</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Response Time</h3>
+                        <p>Mon - Sat: 8AM - 8PM</p>
+                        <p>Fast Response Guaranteed</p>
+                    </div>
+                </div>
+                <form class="contact-form-main" id="contactFormMain">
+                    <h3 style="margin-bottom: 25px; font-size: 1.8rem;">Send Us a Message</h3>
+                    <div class="form-row-contact">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-gold">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section-main">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-main">
+                    <img src="images/tailor sewing.jpeg" alt="Professional Tailoring">
+                </div>
+                <div class="about-content-main">
+                    <h2>About Afum Fashion</h2>
+                    <p>At Afum Fashion, we pride ourselves on delivering exceptional quality and craftsmanship. Our experienced tailors create beautiful African wear using premium fabrics like Ankara, Kente, and other traditional materials.</p>
+                    <p>With years of experience in the fashion industry, we understand the importance of perfect fit and attention to detail. Every piece we create is a testament to our commitment to excellence and our passion for African fashion.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Premium Quality Fabrics</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert Tailoring</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Custom Designs</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fast Delivery</span>
+                        </div>
+                    </div>
+                    <button class="btn-gold" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOP SECTION -->
+    <section id="shop" class="shop-section">
+        <div class="container">
+            <h2 class="section-title">Shop Our Collection</h2>
+            <p style="text-align: center; color: var(--gray); margin-bottom: 50px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Browse through our extensive collection of authentic African fashion for men, women, and children.
+            </p>
+            <div class="shop-filters">
+                <button class="filter-btn active" onclick="filterShopProducts('all')">All Products</button>
+                <button class="filter-btn" onclick="filterShopProducts('women')">Women</button>
+                <button class="filter-btn" onclick="filterShopProducts('men')">Men</button>
+                <button class="filter-btn" onclick="filterShopProducts('girls')">Girls</button>
+                <button class="filter-btn" onclick="filterShopProducts('boys')">Boys</button>
+                <button class="filter-btn" onclick="filterShopProducts('couple')">Couples</button>
+                <button class="filter-btn" onclick="filterShopProducts('group')">Groups</button>
+            </div>
+            <div class="products-grid" id="shopProductsGrid"></div>
+        </div>
+    </section>
+
+    <!-- COLLECTIONS SECTION -->
+    <section id="collections" class="collections-section">
+        <div class="container">
+            <h2 class="section-title">Our Collections</h2>
+            <p style="text-align: center; color: var(--gray); margin-bottom: 50px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Explore our curated collections designed for every occasion and style preference.
+            </p>
+            <div class="collections-grid">
+                <div class="collection-card" onclick="filterShopProducts('women'); document.getElementById('shop').scrollIntoView({behavior: 'smooth'})">
+                    <div class="collection-image">
+                        <img src="images/women/women2.jpg" alt="Women's Collection">
+                        <div class="collection-overlay">
+                            <h3>Women's Collection</h3>
+                            <p>Elegant & Sophisticated</p>
+                            <button class="btn-outline">View Collection</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="collection-card" onclick="filterShopProducts('men'); document.getElementById('shop').scrollIntoView({behavior: 'smooth'})">
+                    <div class="collection-image">
+                        <img src="images/men/men3.jpg" alt="Men's Collection">
+                        <div class="collection-overlay">
+                            <h3>Men's Collection</h3>
+                            <p>Classic & Timeless</p>
+                            <button class="btn-outline">View Collection</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="collection-card" onclick="filterShopProducts('couple'); document.getElementById('shop').scrollIntoView({behavior: 'smooth'})">
+                    <div class="collection-image">
+                        <img src="images/couple/couple2.jpg" alt="Couple's Collection">
+                        <div class="collection-overlay">
+                            <h3>Couple's Collection</h3>
+                            <p>Perfect Matching Sets</p>
+                            <button class="btn-outline">View Collection</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="collection-card" onclick="filterShopProducts('group'); document.getElementById('shop').scrollIntoView({behavior: 'smooth'})">
+                    <div class="collection-image">
+                        <img src="images/group/group2.jpg" alt="Family Collection">
+                        <div class="collection-overlay">
+                            <h3>Family Collection</h3>
+                            <p>Coordinated Outfits</p>
+                            <button class="btn-outline">View Collection</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHECKOUT SECTION - SIMPLIFIED -->
+    <section id="checkout" class="checkout-section" style="display: none;">
+        <div class="container">
+            <div class="checkout-header">
+                <button class="back-btn" onclick="closeCheckout()"><i class="fas fa-arrow-left"></i> Back</button>
+                <h2>Complete Your Order</h2>
+            </div>
+            <div class="checkout-grid">
+                <!-- Left Side - Single Form -->
+                <div class="checkout-forms">
+                    <div class="checkout-card">
+                        <h3><i class="fas fa-user"></i> Your Information</h3>
+                        <form id="shippingForm">
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" name="fullName" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number *</label>
+                                <input type="tel" name="phone" placeholder="0596575569" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email (Optional)</label>
+                                <input type="email" name="email" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Delivery Address *</label>
+                                <textarea name="address" rows="2" placeholder="House number, street, area" required></textarea>
+                            </div>
+                            <div class="form-row-checkout">
+                                <div class="form-group">
+                                    <label>City *</label>
+                                    <input type="text" name="city" placeholder="e.g. Sunyani" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Region *</label>
+                                    <select name="region" required>
+                                        <option value="">Select Region</option>
+                                        <option value="Ahafo">Ahafo</option>
+                                        <option value="Ashanti">Ashanti</option>
+                                        <option value="Bono">Bono</option>
+                                        <option value="Bono East">Bono East</option>
+                                        <option value="Central">Central</option>
+                                        <option value="Eastern">Eastern</option>
+                                        <option value="Greater Accra">Greater Accra</option>
+                                        <option value="North East">North East</option>
+                                        <option value="Northern">Northern</option>
+                                        <option value="Oti">Oti</option>
+                                        <option value="Savannah">Savannah</option>
+                                        <option value="Upper East">Upper East</option>
+                                        <option value="Upper West">Upper West</option>
+                                        <option value="Volta">Volta</option>
+                                        <option value="Western">Western</option>
+                                        <option value="Western North">Western North</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="checkout-card">
+                        <h3><i class="fas fa-credit-card"></i> Payment Method</h3>
+                        <div class="payment-methods">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="momo" checked>
+                                <div class="payment-card">
+                                    <div class="payment-header">
+                                        <i class="fas fa-mobile-alt"></i>
+                                        <span>Mobile Money</span>
+                                    </div>
+                                    <div class="payment-logos">
+                                        <span class="momo-badge mtn">MTN</span>
+                                        <span class="momo-badge voda">Vodafone</span>
+                                        <span class="momo-badge airtel">AirtelTigo</span>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cod">
+                                <div class="payment-card">
+                                    <div class="payment-header">
+                                        <i class="fas fa-money-bill-wave"></i>
+                                        <span>Cash on Delivery</span>
+                                    </div>
+                                    <p class="payment-desc">Pay when you receive</p>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- Mobile Money Form -->
+                        <div id="momoForm" class="payment-form">
+                            <div class="form-group">
+                                <label>Network *</label>
+                                <select name="momoNetwork" required>
+                                    <option value="">Choose network</option>
+                                    <option value="mtn">MTN Mobile Money</option>
+                                    <option value="vodafone">Vodafone Cash</option>
+                                    <option value="airteltigo">AirtelTigo Money</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>MoMo Number *</label>
+                                <input type="tel" name="momoNumber" placeholder="0241234567" required>
+                            </div>
+                        </div>
+
+                        <!-- COD Info -->
+                        <div id="codInfo" class="payment-form" style="display: none;">
+                            <div class="cod-notice">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <p style="margin: 0;">Pay with cash when your order arrives. Have exact amount ready.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side - Order Summary -->
+                <div class="checkout-summary">
+                    <div class="summary-card">
+                        <h3>Order Summary</h3>
+                        <div class="summary-items" id="checkoutItems"></div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="checkoutSubtotal">GH₵ 0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Delivery</span>
+                            <span>GH₵ 20.00</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span id="checkoutTotal">GH₵ 0.00</span>
+                        </div>
+                        <button class="btn-gold btn-block" onclick="processPayment()">Place Order</button>
+                        <div class="secure-badge">
+                            <i class="fas fa-lock"></i>
+                            <span>Secure Checkout</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORDER CONFIRMATION SECTION -->
+    <section id="orderConfirmation" class="confirmation-section" style="display: none;">
+        <div class="container">
+            <div class="confirmation-card">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Order Placed Successfully!</h2>
+                <p class="order-number">Order #<span id="orderNumber"></span></p>
+                <p class="confirmation-message">Thank you for your order! We've received your payment and will start processing your order shortly.</p>
+                <div class="confirmation-details" id="confirmationDetails"></div>
+                <div class="confirmation-actions">
+                    <button class="btn-gold" onclick="closeConfirmation()">Continue Shopping</button>
+                    <button class="btn-outline" onclick="viewOrderDetails()" style="border-color: var(--accent-gold); color: var(--accent-gold);">View Order Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOM ORDER SECTION -->
+    <section id="customOrder" class="custom-order-section">
+        <div class="container">
+            <div class="custom-order-header">
+                <h1>Place Your Custom Order</h1>
+                <p>Upload your design and provide measurements for a perfect fit. Our expert tailors will create your dream outfit.</p>
+            </div>
+            
+            <form class="custom-order-form" id="customOrderForm">
+                <!-- Personal Information -->
+                <div class="order-form-card">
+                    <h3><i class="fas fa-user"></i> Personal Information</h3>
+                    <div class="form-row-custom">
+                        <div class="form-group">
+                            <label>Full Name *</label>
+                            <input type="text" name="fullName" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number *</label>
+                            <input type="tel" name="phone" required placeholder="e.g. 0596575569">
+                        </div>
+                    </div>
+                    <div class="form-row-custom">
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" name="email" placeholder="afumfashion@gmail.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Gender *</label>
+                            <select name="gender" required>
+                                <option value="">Select Gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="unisex">Unisex</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Body Measurements -->
+                <div class="order-form-card">
+                    <h3><i class="fas fa-ruler"></i> Body Measurements (in inches)</h3>
+                    <p class="measurement-note"><i class="fas fa-info-circle"></i> Please provide accurate measurements for the best fit. Need help? <a href="#" class="link-gold" onclick="showMeasurementGuide(event)">View Measurement Guide</a></p>
+                    <div class="form-row-custom">
+                        <div class="form-group">
+                            <label>Chest/Bust *</label>
+                            <input type="number" name="chest" required placeholder="e.g. 38" step="0.5" min="20" max="60">
+                        </div>
+                        <div class="form-group">
+                            <label>Waist *</label>
+                            <input type="number" name="waist" required placeholder="e.g. 32" step="0.5" min="20" max="60">
+                        </div>
+                    </div>
+                    <div class="form-row-custom">
+                        <div class="form-group">
+                            <label>Shoulder Width *</label>
+                            <input type="number" name="shoulder" required placeholder="e.g. 16" step="0.5" min="10" max="30">
+                        </div>
+                        <div class="form-group">
+                            <label>Sleeve Length *</label>
+                            <input type="number" name="sleeve" required placeholder="e.g. 24" step="0.5" min="10" max="40">
+                        </div>
+                    </div>
+                    <div class="form-row-custom">
+                        <div class="form-group">
+                            <label>Hip</label>
+                            <input type="number" name="hip" placeholder="e.g. 40" step="0.5" min="20" max="60">
+                        </div>
+                        <div class="form-group">
+                            <label>Length (Top/Dress)</label>
+                            <input type="number" name="length" placeholder="e.g. 28" step="0.5" min="10" max="60">
+                        </div>
+                    </div>
+                    <div class="form-row-custom">
+                        <div class="form-group">
+                            <label>Neck</label>
+                            <input type="number" name="neck" placeholder="e.g. 15" step="0.5" min="10" max="25">
+                        </div>
+                        <div class="form-group">
+                            <label>Inseam (for trousers)</label>
+                            <input type="number" name="inseam" placeholder="e.g. 30" step="0.5" min="20" max="40">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design Upload -->
+                <div class="order-form-card">
+                    <h3><i class="fas fa-image"></i> Upload Your Design</h3>
+                    <p class="measurement-note"><i class="fas fa-info-circle"></i> Upload images of the design you want. You can upload multiple images (max 5 images, 5MB each)</p>
+                    <div class="upload-zone" id="uploadZone">
+                        <input type="file" id="designUpload" name="designs" accept="image/*" multiple hidden>
+                        <div class="upload-placeholder" id="uploadPlaceholder">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <h4>Drag & Drop Images Here</h4>
+                            <p>or</p>
+                            <button type="button" class="btn-gold" onclick="document.getElementById('designUpload').click()">Browse Files</button>
+                            <p class="upload-hint">Supported: JPG, PNG, JPEG (Max 5MB each)</p>
+                        </div>
+                        <div class="preview-grid" id="previewGrid"></div>
+                    </div>
+                </div>
+
+                <!-- Order Details -->
+                <div class="order-form-card">
+                    <h3><i class="fas fa-clipboard-list"></i> Order Details</h3>
+                    <div class="form-row-custom">
+                        <div class="form-group">
+                            <label>Fabric Preference</label>
+                            <select name="fabric">
+                                <option value="">Select Fabric Type</option>
+                                <option value="ankara">Ankara</option>
+                                <option value="kente">Kente</option>
+                                <option value="dashiki">Dashiki</option>
+                                <option value="cotton">Cotton</option>
+                                <option value="silk">Silk</option>
+                                <option value="other">Other (Specify in notes)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Preferred Delivery Date</label>
+                            <input type="date" name="deliveryDate" id="deliveryDateInput">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Special Instructions / Additional Notes</label>
+                        <textarea name="instructions" rows="5" placeholder="Any specific requirements, color preferences, style details, or special requests..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Delivery Information -->
+                <div class="order-form-card">
+                    <h3><i class="fas fa-shipping-fast"></i> Delivery Information</h3>
+                    <div class="form-group">
+                        <label>Delivery Address *</label>
+                        <textarea name="address" rows="3" required placeholder="House number, street name, area"></textarea>
+                    </div>
+                    <div class="form-row-custom">
+                        <div class="form-group">
+                            <label>City *</label>
+                            <input type="text" name="city" required placeholder="e.g. Accra">
+                        </div>
+                        <div class="form-group">
+                            <label>Region *</label>
+                            <select name="region" required>
+                                <option value="">Select Region</option>
+                                <option value="Ahafo">Ahafo</option>
+                                <option value="Ashanti">Ashanti</option>
+                                <option value="Bono">Bono</option>
+                                <option value="Bono East">Bono East</option>
+                                <option value="Central">Central</option>
+                                <option value="Eastern">Eastern</option>
+                                <option value="Greater Accra">Greater Accra</option>
+                                <option value="North East">North East</option>
+                                <option value="Northern">Northern</option>
+                                <option value="Oti">Oti</option>
+                                <option value="Savannah">Savannah</option>
+                                <option value="Upper East">Upper East</option>
+                                <option value="Upper West">Upper West</option>
+                                <option value="Volta">Volta</option>
+                                <option value="Western">Western</option>
+                                <option value="Western North">Western North</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-actions">
+                    <button type="submit" class="btn-gold btn-large">
+                        <i class="fas fa-paper-plane"></i> Submit Custom Order
+                    </button>
+                    <p class="form-note">By submitting this form, you agree to our terms and conditions. We'll contact you within 24 hours to confirm your order and discuss pricing.</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- MEASUREMENT GUIDE MODAL -->
+    <div class="modal" id="measurementGuideModal">
+        <div class="modal-content modal-large">
+            <button class="close-modal" onclick="closeMeasurementGuide()"><i class="fas fa-times"></i></button>
+            <h2>How to Take Your Measurements</h2>
+            <div class="measurement-guide">
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fas fa-ruler-horizontal"></i></div>
+                    <h4>Chest/Bust</h4>
+                    <p>Measure around the fullest part of your chest, keeping the tape parallel to the floor.</p>
+                </div>
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fas fa-ruler-horizontal"></i></div>
+                    <h4>Waist</h4>
+                    <p>Measure around your natural waistline, keeping the tape comfortably loose.</p>
+                </div>
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fas fa-ruler-horizontal"></i></div>
+                    <h4>Shoulder Width</h4>
+                    <p>Measure from one shoulder point to the other across your back.</p>
+                </div>
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fas fa-ruler-vertical"></i></div>
+                    <h4>Sleeve Length</h4>
+                    <p>Measure from the shoulder point down to your wrist bone.</p>
+                </div>
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fas fa-ruler-horizontal"></i></div>
+                    <h4>Hip</h4>
+                    <p>Measure around the fullest part of your hips, about 8 inches below your waist.</p>
+                </div>
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fas fa-ruler-vertical"></i></div>
+                    <h4>Length</h4>
+                    <p>Measure from the highest point of your shoulder down to where you want the garment to end.</p>
+                </div>
+            </div>
+            <div class="guide-tips">
+                <h4><i class="fas fa-lightbulb"></i> Tips for Accurate Measurements</h4>
+                <ul>
+                    <li>Use a flexible measuring tape</li>
+                    <li>Wear fitted clothing or undergarments</li>
+                    <li>Stand naturally and don't hold your breath</li>
+                    <li>Ask someone to help you for better accuracy</li>
+                    <li>Measure twice to confirm</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- USER ACCOUNT SECTION -->
+    <section id="userAccount" class="user-account-section" style="display: none;">
+        <div class="container">
+            <div class="account-header">
+                <h1>My Account</h1>
+                <button class="btn-outline" onclick="closeUserAccount()" style="border-color: var(--accent-gold); color: var(--accent-gold);">Back to Home</button>
+            </div>
+            
+            <div class="account-grid">
+                <!-- Sidebar Navigation -->
+                <div class="account-sidebar">
+                    <div class="account-user-info">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 id="accountUserName">Guest User</h3>
+                        <p id="accountUserEmail">guest@example.com</p>
+                    </div>
+                    <nav class="account-nav">
+                        <a href="#" class="account-nav-link active" onclick="showAccountTab('dashboard', event)">
+                            <i class="fas fa-th-large"></i> Dashboard
+                        </a>
+                        <a href="#" class="account-nav-link" onclick="showAccountTab('orders', event)">
+                            <i class="fas fa-shopping-bag"></i> My Orders
+                        </a>
+                        <a href="#" class="account-nav-link" onclick="showAccountTab('profile', event)">
+                            <i class="fas fa-user-edit"></i> Profile Settings
+                        </a>
+                        <a href="#" class="account-nav-link" onclick="showAccountTab('addresses', event)">
+                            <i class="fas fa-map-marker-alt"></i> Saved Addresses
+                        </a>
+                        <a href="#" class="account-nav-link" onclick="showAccountTab('wishlist', event)">
+                            <i class="fas fa-heart"></i> Wishlist
+                        </a>
+                        <a href="#" class="account-nav-link" onclick="logout()">
+                            <i class="fas fa-sign-out-alt"></i> Logout
+                        </a>
+                    </nav>
+                </div>
+
+                <!-- Main Content Area -->
+                <div class="account-content">
+                    <!-- Dashboard Tab -->
+                    <div class="account-tab active" id="dashboardTab">
+                        <h2>Dashboard</h2>
+                        <div class="dashboard-stats">
+                            <div class="stat-card">
+                                <div class="stat-icon" style="background: rgba(212, 175, 55, 0.1);">
+                                    <i class="fas fa-shopping-bag" style="color: var(--accent-gold);"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 id="totalOrders">0</h3>
+                                    <p>Total Orders</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon" style="background: rgba(76, 175, 80, 0.1);">
+                                    <i class="fas fa-check-circle" style="color: #4caf50;"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 id="completedOrders">0</h3>
+                                    <p>Completed</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon" style="background: rgba(255, 152, 0, 0.1);">
+                                    <i class="fas fa-clock" style="color: #ff9800;"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 id="pendingOrders">0</h3>
+                                    <p>Pending</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon" style="background: rgba(244, 67, 54, 0.1);">
+                                    <i class="fas fa-heart" style="color: #f44336;"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 id="wishlistCount">0</h3>
+                                    <p>Wishlist Items</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recent-orders">
+                            <h3>Recent Orders</h3>
+                            <div id="recentOrdersList"></div>
+                        </div>
+                    </div>
+
+                    <!-- Orders Tab -->
+                    <div class="account-tab" id="ordersTab" style="display: none;">
+                        <div class="tab-header">
+                            <h2>My Orders</h2>
+                            <div class="order-filters">
+                                <button class="filter-btn active" onclick="filterOrders('all')">All</button>
+                                <button class="filter-btn" onclick="filterOrders('pending')">Pending</button>
+                                <button class="filter-btn" onclick="filterOrders('processing')">Processing</button>
+                                <button class="filter-btn" onclick="filterOrders('completed')">Completed</button>
+                                <button class="filter-btn" onclick="filterOrders('cancelled')">Cancelled</button>
+                            </div>
+                        </div>
+                        <div id="ordersList"></div>
+                    </div>
+
+                    <!-- Profile Tab -->
+                    <div class="account-tab" id="profileTab" style="display: none;">
+                        <h2>Profile Settings</h2>
+                        <form class="profile-form" id="profileForm">
+                            <div class="form-row-custom">
+                                <div class="form-group">
+                                    <label>Full Name *</label>
+                                    <input type="text" name="fullName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number *</label>
+                                    <input type="tel" name="phone" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address *</label>
+                                <input type="email" name="email" required>
+                            </div>
+                            <div class="form-row-custom">
+                                <div class="form-group">
+                                    <label>Gender</label>
+                                    <select name="gender">
+                                        <option value="">Select Gender</option>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Date of Birth</label>
+                                    <input type="date" name="dob">
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-gold">Update Profile</button>
+                        </form>
+
+                        <div class="password-section">
+                            <h3>Change Password</h3>
+                            <form class="password-form" id="passwordForm">
+                                <div class="form-group">
+                                    <label>Current Password *</label>
+                                    <input type="password" name="currentPassword" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>New Password *</label>
+                                    <input type="password" name="newPassword" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Confirm New Password *</label>
+                                    <input type="password" name="confirmPassword" required>
+                                </div>
+                                <button type="submit" class="btn-gold">Change Password</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Addresses Tab -->
+                    <div class="account-tab" id="addressesTab" style="display: none;">
+                        <div class="tab-header">
+                            <h2>Saved Addresses</h2>
+                            <button class="btn-gold" onclick="showAddAddressModal()"><i class="fas fa-plus"></i> Add New Address</button>
+                        </div>
+                        <div class="addresses-grid" id="addressesList"></div>
+                    </div>
+
+                    <!-- Wishlist Tab -->
+                    <div class="account-tab" id="wishlistTab" style="display: none;">
+                        <h2>My Wishlist</h2>
+                        <div class="products-grid" id="wishlistProducts"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORDER TRACKING MODAL -->
+    <div class="modal" id="orderTrackingModal">
+        <div class="modal-content modal-large">
+            <button class="close-modal" onclick="closeOrderTracking()"><i class="fas fa-times"></i></button>
+            <h2>Track Your Order</h2>
+            <div id="trackingContent"></div>
+        </div>
+    </div>
+
+    <!-- ADD ADDRESS MODAL -->
+    <div class="modal" id="addAddressModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeAddAddressModal()"><i class="fas fa-times"></i></button>
+            <h2>Add New Address</h2>
+            <form id="addAddressForm">
+                <div class="form-group">
+                    <label>Address Label *</label>
+                    <input type="text" name="label" placeholder="e.g. Home, Office" required>
+                </div>
+                <div class="form-group">
+                    <label>Full Address *</label>
+                    <textarea name="address" rows="3" required></textarea>
+                </div>
+                <div class="form-row-custom">
+                    <div class="form-group">
+                        <label>City *</label>
+                        <input type="text" name="city" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Region *</label>
+                        <select name="region" required>
+                            <option value="">Select Region</option>
+                            <option value="Ahafo">Ahafo</option>
+                            <option value="Ashanti">Ashanti</option>
+                            <option value="Bono">Bono</option>
+                            <option value="Bono East">Bono East</option>
+                            <option value="Central">Central</option>
+                            <option value="Eastern">Eastern</option>
+                            <option value="Greater Accra">Greater Accra</option>
+                            <option value="North East">North East</option>
+                            <option value="Northern">Northern</option>
+                            <option value="Oti">Oti</option>
+                            <option value="Savannah">Savannah</option>
+                            <option value="Upper East">Upper East</option>
+                            <option value="Upper West">Upper West</option>
+                            <option value="Volta">Volta</option>
+                            <option value="Western">Western</option>
+                            <option value="Western North">Western North</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number *</label>
+                    <input type="tel" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" name="isDefault"> Set as default address
+                    </label>
+                </div>
+                <button type="submit" class="btn-gold btn-block">Save Address</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- NEWSLETTER POPUP -->
+    <div class="newsletter-popup" id="newsletterPopup">
+        <div class="newsletter-content">
+            <button class="close-newsletter" onclick="closeNewsletterPopup()"><i class="fas fa-times"></i></button>
+            <div class="newsletter-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <h3>Get 20% Off Your First Order!</h3>
+            <p>Subscribe to our newsletter and receive exclusive deals, new arrivals, and fashion tips.</p>
+            <form id="newsletterForm" onsubmit="subscribeNewsletter(event)">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn-gold">Subscribe Now</button>
+            </form>
+            <label style="margin-top: 15px; display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--gray);">
+                <input type="checkbox" id="dontShowAgain"> Don't show this again
+            </label>
+        </div>
+    </div>
+
+    <!-- LIVE CHAT WIDGET -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header" onclick="toggleChat()">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <div class="chat-avatar">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <div>
+                    <h4>Live Support</h4>
+                    <p class="chat-status"><span class="status-dot"></span> Online</p>
+                </div>
+            </div>
+            <i class="fas fa-chevron-down" id="chatToggleIcon"></i>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="chat-messages" id="chatMessages">
+                <div class="chat-message bot">
+                    <div class="message-avatar"><i class="fas fa-robot"></i></div>
+                    <div class="message-content">
+                        <p>Hello! 👋 Welcome to Afum Fashion. How can we help you today?</p>
+                        <span class="message-time">Just now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="quick-replies">
+                <button onclick="sendQuickReply('Track my order')">Track Order</button>
+                <button onclick="sendQuickReply('Size guide')">Size Guide</button>
+                <button onclick="sendQuickReply('Custom order')">Custom Order</button>
+            </div>
+            <form class="chat-input-form" onsubmit="sendChatMessage(event)">
+                <input type="text" id="chatInput" placeholder="Type your message...">
+                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- FLOATING ACTION BUTTONS -->
+    <div class="floating-actions">
+        <button class="floating-btn" id="floatingSearch" title="Search">
+            <i class="fas fa-search"></i>
+        </button>
+        <button class="floating-btn" id="compareBtn" title="Compare Products" onclick="openCompareModal()">
+            <i class="fas fa-balance-scale"></i>
+            <span class="badge" id="compareBadge">0</span>
+        </button>
+    </div>
+
+    <!-- SCROLL TO TOP BUTTON -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart" onclick="closeCart()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal:</span>
+                <span class="total-amount" id="cartTotal">GH₵ 0.00</span>
+            </div>
+            <button class="btn-gold btn-block" onclick="checkout()">Checkout</button>
+            <button class="btn-outline btn-block" onclick="closeCart()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- AUTH MODAL -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeAuthModal()"><i class="fas fa-times"></i></button>
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" onclick="showLogin()">Login</button>
+                    <button class="auth-tab" onclick="showRegister()">Register</button>
+                </div>
+                
+                <!-- Login Form -->
+                <form class="auth-form" id="loginForm">
+                    <h2>Welcome Back</h2>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" placeholder="Password" required>
+                    </div>
+                    <div class="form-options">
+                        <label><input type="checkbox"> Remember me</label>
+                        <a href="#" class="link-gold">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn-gold btn-block">Login</button>
+                </form>
+
+                <!-- Register Form -->
+                <form class="auth-form" id="registerForm" style="display: none;">
+                    <h2>Create Account</h2>
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" placeholder="Password" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" placeholder="Confirm Password" required>
+                    </div>
+                    <div class="form-options">
+                        <label><input type="checkbox" required> I agree to Terms & Conditions</label>
+                    </div>
+                    <button type="submit" class="btn-gold btn-block">Register</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEARCH MODAL -->
+    <div class="modal" id="searchModal">
+        <div class="modal-content search-modal-content">
+            <button class="close-modal" onclick="closeSearchModal()"><i class="fas fa-times"></i></button>
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search for products..." oninput="searchProducts()">
+                </div>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT QUICK VIEW MODAL -->
+    <div class="modal" id="productModal">
+        <div class="modal-content product-modal-content">
+            <button class="close-modal" onclick="closeProductModal()"><i class="fas fa-times"></i></button>
+            <div class="product-details" id="productDetails"></div>
+        </div>
+    </div>
+
+    <!-- SIZE GUIDE MODAL -->
+    <div class="modal" id="sizeGuideModal">
+        <div class="modal-content modal-large">
+            <button class="close-modal" onclick="closeSizeGuide()"><i class="fas fa-times"></i></button>
+            <h2>Size Guide</h2>
+            <div class="size-guide-tabs">
+                <button class="size-tab active" onclick="showSizeTab('women')">Women</button>
+                <button class="size-tab" onclick="showSizeTab('men')">Men</button>
+                <button class="size-tab" onclick="showSizeTab('kids')">Kids</button>
+            </div>
+            <div class="size-guide-content" id="sizeGuideContent">
+                <!-- Women's Size Chart -->
+                <div class="size-chart active" id="womenChart">
+                    <table class="size-table">
+                        <thead>
+                            <tr>
+                                <th>Size</th>
+                                <th>Bust (inches)</th>
+                                <th>Waist (inches)</th>
+                                <th>Hip (inches)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>XS</td><td>30-32</td><td>24-26</td><td>34-36</td></tr>
+                            <tr><td>S</td><td>32-34</td><td>26-28</td><td>36-38</td></tr>
+                            <tr><td>M</td><td>34-36</td><td>28-30</td><td>38-40</td></tr>
+                            <tr><td>L</td><td>36-38</td><td>30-32</td><td>40-42</td></tr>
+                            <tr><td>XL</td><td>38-40</td><td>32-34</td><td>42-44</td></tr>
+                            <tr><td>XXL</td><td>40-42</td><td>34-36</td><td>44-46</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Men's Size Chart -->
+                <div class="size-chart" id="menChart">
+                    <table class="size-table">
+                        <thead>
+                            <tr>
+                                <th>Size</th>
+                                <th>Chest (inches)</th>
+                                <th>Waist (inches)</th>
+                                <th>Shoulder (inches)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>S</td><td>36-38</td><td>30-32</td><td>16-17</td></tr>
+                            <tr><td>M</td><td>38-40</td><td>32-34</td><td>17-18</td></tr>
+                            <tr><td>L</td><td>40-42</td><td>34-36</td><td>18-19</td></tr>
+                            <tr><td>XL</td><td>42-44</td><td>36-38</td><td>19-20</td></tr>
+                            <tr><td>XXL</td><td>44-46</td><td>38-40</td><td>20-21</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Kids Size Chart -->
+                <div class="size-chart" id="kidsChart">
+                    <table class="size-table">
+                        <thead>
+                            <tr>
+                                <th>Age</th>
+                                <th>Height (inches)</th>
+                                <th>Chest (inches)</th>
+                                <th>Waist (inches)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>2-3 years</td><td>35-38</td><td>20-21</td><td>19-20</td></tr>
+                            <tr><td>4-5 years</td><td>38-42</td><td>21-22</td><td>20-21</td></tr>
+                            <tr><td>6-7 years</td><td>42-46</td><td>22-24</td><td>21-22</td></tr>
+                            <tr><td>8-9 years</td><td>46-50</td><td>24-26</td><td>22-23</td></tr>
+                            <tr><td>10-12 years</td><td>50-55</td><td>26-28</td><td>23-25</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="size-guide-tips">
+                <h4><i class="fas fa-lightbulb"></i> How to Measure</h4>
+                <ul>
+                    <li>Use a flexible measuring tape</li>
+                    <li>Measure over light clothing</li>
+                    <li>Keep the tape snug but not tight</li>
+                    <li>For best results, have someone help you</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT COMPARISON MODAL -->
+    <div class="modal" id="compareModal">
+        <div class="modal-content modal-large">
+            <button class="close-modal" onclick="closeCompareModal()"><i class="fas fa-times"></i></button>
+            <h2>Compare Products</h2>
+            <div class="compare-grid" id="compareGrid"></div>
+        </div>
+    </div>
+
+    <!-- FULL CART PAGE MODAL -->
+    <div class="modal" id="fullCartModal">
+        <div class="modal-content modal-large">
+            <button class="close-modal" onclick="closeFullCart()"><i class="fas fa-times"></i></button>
+            <h2>Shopping Cart</h2>
+            <div class="full-cart-content">
+                <div class="cart-items-table" id="fullCartItems"></div>
+                <div class="cart-summary-box">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="fullCartSubtotal">GH₵ 0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery Fee</span>
+                        <span>GH₵ 20.00</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="fullCartTotal">GH₵ 0.00</span>
+                    </div>
+                    <button class="btn-gold btn-block" onclick="checkout()">Proceed to Checkout</button>
+                    <button class="btn-outline btn-block" onclick="closeFullCart()" style="border-color: var(--accent-gold); color: var(--accent-gold);">Continue Shopping</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- REVIEW MODAL -->
+    <div class="modal" id="reviewModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeReviewModal()"><i class="fas fa-times"></i></button>
+            <h2>Write a Review</h2>
+            <form id="reviewForm" onsubmit="submitReview(event)">
+                <div class="form-group">
+                    <label>Your Rating *</label>
+                    <div class="star-rating" id="starRating">
+                        <i class="far fa-star" data-rating="1"></i>
+                        <i class="far fa-star" data-rating="2"></i>
+                        <i class="far fa-star" data-rating="3"></i>
+                        <i class="far fa-star" data-rating="4"></i>
+                        <i class="far fa-star" data-rating="5"></i>
+                    </div>
+                    <input type="hidden" id="ratingValue" required>
+                </div>
+                <div class="form-group">
+                    <label>Your Name *</label>
+                    <input type="text" name="reviewName" required>
+                </div>
+                <div class="form-group">
+                    <label>Your Review *</label>
+                    <textarea name="reviewText" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-gold btn-block">Submit Review</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="images/Essel_logo.png" alt="Afum Fashion">
+                        <h3>Afum Fashion</h3>
+                    </div>
+                    <p>Your destination for authentic African fashion. Custom-made designs with premium quality fabrics.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Women's Fashion</a></li>
+                        <li><a href="#">Men's Fashion</a></li>
+                        <li><a href="#">Girls' Fashion</a></li>
+                        <li><a href="#">Boys' Fashion</a></li>
+                        <li><a href="#">Couples & Groups</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +233 59 657 5569</li>
+                        <li><i class="fas fa-envelope"></i> afumfashion@gmail.com</li>
+                        <li><i class="fas fa-shipping-fast"></i> Nationwide Delivery</li>
+                        <li><i class="fas fa-whatsapp"></i> WhatsApp Orders</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Afum Fashion. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
